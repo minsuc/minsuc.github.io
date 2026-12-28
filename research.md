@@ -24,7 +24,7 @@ Accepted at <b><i>International Economic Review</i></b>
 with <a href="http://www.ko-ami.com/" style="color:#000000;">Ami Ko</a><br>
 <b><i>Quantitative Economics</i></b>, 2026, 17: 1344-1388.
 
-[Bridging Micro and Macro Production Functions: The Fiscal Multiplier of Infrastructure Investment](https://github.com/minsuc/Econ103_LPS/raw/main/papers/Draft_CL.pdf)<br> 
+[Bridging Micro and Macro Production Functions: The Fiscal Multiplier of Infrastructure Investment](https://www.sciencedirect.com/science/article/pii/S0304393225001448)<br> 
 with <a href="https://sites.google.com/sas.upenn.edu/hanbaeklee" style="color:#000000;">Hanbaek Lee</a><br>
 [Online Appendix](https://github.com/minsuc/Econ103_LPS/raw/master/main/Appendix_CL.pdf)<br>
 <b><i>Journal of Monetary Economics</i></b>, 2026, 157.
