@@ -10,10 +10,6 @@ permalink: /research/
 
 ## Publications
 
-[Intrahousehold Inequality and Savings in Retirement](https://github.com/minsuc/Econ103_LPS/raw/main/papers/Chang_Ko_June2026.pdf)<br> 
-with <a href="http://www.ko-ami.com/" style="color:#000000;">Ami Ko</a><br>
-Accepted at <b><i>Quantitative Economics</i></b>
-
 [On the Effects of Monetary Policy Shocks on Income and Consumption Heterogeneity](https://github.com/minsuc/Econ103_LPS/raw/main/papers/HH_Het_MP_v21_paper.pdf)<br>
 with <a href="https://web.sas.upenn.edu/schorf/" style="color:#000000;">Frank Schorfheide</a><br>
 [Online Appendix](https://github.com/minsuc/Econ103_LPS/raw/main/papers/HH_Het_MP_v21_appendix.pdf)<br>
@@ -24,6 +20,10 @@ Accepted at <b><i>American Economic Journal: Macroeconomics</i></b>
 with <a href="https://sites.google.com/site/chunzanwu/" style="color:#000000;">Chunzan Wu</a><br>
 Accepted at <b><i>International Economic Review</i></b>
 
+[Intrahousehold Inequality and Savings in Retirement](https://www.econometricsociety.org/publications/quantitative-economics/2026/11/01/Intrahousehold-Inequality-and-Savings-in-Retirement)<br> 
+with <a href="http://www.ko-ami.com/" style="color:#000000;">Ami Ko</a><br>
+<b><i>Quantitative Economics</i></b>, 2026, 17: 1344-1388.
+
 [Bridging Micro and Macro Production Functions: The Fiscal Multiplier of Infrastructure Investment](https://github.com/minsuc/Econ103_LPS/raw/main/papers/Draft_CL.pdf)<br> 
 with <a href="https://sites.google.com/sas.upenn.edu/hanbaeklee" style="color:#000000;">Hanbaek Lee</a><br>
 [Online Appendix](https://github.com/minsuc/Econ103_LPS/raw/master/main/Appendix_CL.pdf)<br>
@@ -33,18 +33,18 @@ with <a href="https://sites.google.com/sas.upenn.edu/hanbaeklee" style="color:#0
 with <a href="https://sites.google.com/site/xiaohongchenyale/" style="color:#000000;">Xiaohong Chen</a> and <a href="https://web.sas.upenn.edu/schorf/" style="color:#000000;">Frank Schorfheide</a><br>
 Alpha estimation and density conversion (2023-05-21) via [Dropbox Link](https://www.dropbox.com/s/nqlz3g6p9fr5evs/Alpha%20Estimation%20and%20Conversion_v20230521.zip?dl=0)<br> 
 Replication files (2022-10-17) via [Dropbox Link](https://www.dropbox.com/s/lbvq0gvyqd98wv7/Replication_v20221017.zip?dl=0)<br>
-<b><i>Journal of Political Economy</i></b>, 2024, 132 (12), pp. 4021-4067.
+<b><i>Journal of Political Economy</i></b>, 2024, 132 (12): 4021-4067.
 
 [Changing Marital Transitions and Homeownership Among Young Households](https://www.sciencedirect.com/science/article/abs/pii/S1094202523000716)<br> 
-<b><i>Review of Economic Dynamics</i></b>, 2024, 52, pp. 46-63.
+<b><i>Review of Economic Dynamics</i></b>, 2024, 52: 46-63.
 
 [A Generalized Focused Information Criterion for GMM with Applications to Panel Data Models](https://onlinelibrary.wiley.com/doi/abs/10.1002/jae.2614)<br>
 with <a href="https://ditraglia.com" style="color:#000000;">Francis J. DiTraglia</a><br>
- <b><i>Journal of Applied Econometrics</i></b>, 2018, 33 (3), pp. 378-397.
+ <b><i>Journal of Applied Econometrics</i></b>, 2018, 33 (3): 378-397.
 
 [Nonparametric Tests of Conditional Treatment Effects with an Application to Single-Sex Schooling on Academic Achievements](http://onlinelibrary.wiley.com/doi/10.1111/ectj.12050/abstract)<br> 
 with <a href="https://sites.google.com/site/sokbae/" style="color:#000000;">Sokbae (Simon) Lee</a> and <a href="https://sites.google.com/site/whangyjhomepage/" style="color:#000000;">Yoon-Jae Whang</a><br>
-<b><i>The Econometrics Journal</i></b>, 2015, 18 (3), pp. 307-346.
+<b><i>The Econometrics Journal</i></b>, 2015, 18 (3): 307-346.
 
 
 ## Work in Progress
